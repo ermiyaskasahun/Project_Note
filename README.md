@@ -1,4 +1,4 @@
-# Profile Notes API — Step 1 (Skeleton)
+# Profile Notes API
 
 Teaching backend built **step by step**. This step: Express + MongoDB + Mongoose only.
 
